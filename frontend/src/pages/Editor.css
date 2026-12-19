@@ -1,0 +1,343 @@
+.code-editor-page {
+  min-height: 100vh;
+  background: #080d1b;
+  color: #f5f3ff;
+  padding-bottom: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.editor-page-header {
+  padding: 22px 5%;
+  background: #10152a;
+  border-bottom: 1px solid #252c49;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.editor-page-header h2 {
+  color: #a78bfa;
+}
+
+.editor-page-header span {
+  color: #94a3b8;
+}
+
+.editor-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 35px auto;
+}
+
+.editor-container h1 {
+  color: #a78bfa;
+  margin-bottom: 10px;
+}
+
+.editor-container > p {
+  color: #a5b1cc;
+  margin-bottom: 25px;
+}
+
+.question-box,
+.monaco-box,
+.output-box {
+  background: #101a30;
+  border: 1px solid #293657;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px rgba(91, 65, 190, 0.08);
+}
+
+.question-box h3,
+.monaco-header h3,
+.output-box h3 {
+  color: #a78bfa;
+  margin-bottom: 15px;
+}
+
+.question-box textarea {
+  width: 100%;
+  min-height: 110px;
+  padding: 15px;
+  resize: vertical;
+  border: 1px solid #303c5e;
+  border-radius: 10px;
+  background: #080f20;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  outline: none;
+}
+
+.question-box textarea::placeholder {
+  color: #8290ad;
+}
+
+.question-box textarea:focus {
+  border-color: #8a55f7;
+  box-shadow: 0 0 8px rgba(138, 85, 247, 0.2);
+}
+
+.monaco-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.monaco-header select {
+  padding: 9px;
+  border: 1px solid #303c5e;
+  border-radius: 8px;
+  background: #080f20;
+  color: #ffffff;
+  outline: none;
+}
+
+.run-section {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 15px;
+}
+
+.run-section button {
+  background: linear-gradient(90deg, #8a55f7, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.run-section button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.run-section button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.output-box pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #cbd5e1;
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 650px) {
+  .editor-container {
+    width: 94%;
+  }
+
+  .editor-page-header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .monaco-header {
+    flex-wrap: wrap;
+  }
+}
+.editor-page-header {
+  position: relative;
+}
+
+.back-button {
+  padding: 10px 15px;
+  border: 1px solid #493A75;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #8A55F7, #2563EB);
+  color: #FFFFFF;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.code-editor-page.dark {
+  min-height: 100vh;
+  background: #080B18;
+  color: #F5F3FF;
+}
+
+.code-editor-page.dark .editor-page-header {
+  background: #10152A;
+  border-bottom: 1px solid #252C49;
+}
+
+.code-editor-page.dark .question-box,
+.code-editor-page.dark .monaco-box,
+.code-editor-page.dark .output-box {
+  background: #101A30;
+  border: 1px solid #303C5E;
+  color: #F5F3FF;
+  border-radius: 14px;
+}
+
+.code-editor-page.dark .question-box textarea {
+  background: #080F20;
+  color: #F5F3FF;
+  border: 1px solid #303C5E;
+}
+
+.code-editor-page.dark .question-box textarea::placeholder {
+  color: #8290AD;
+}
+
+.code-editor-page.dark .question-box textarea:focus {
+  outline: none;
+  border-color: #8A55F7;
+  box-shadow: 0 0 10px rgba(138, 85, 247, 0.2);
+}
+/* Recent Activity */
+
+.recent-activity-section {
+  margin-top: 35px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #10152A;
+  border: 1px solid #252C49;
+  color: #F5F3FF;
+}
+
+.recent-activity-section h2 {
+  margin-bottom: 20px;
+  color: #A78BFA;
+}
+
+.history-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.history-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  flex: 1;
+}
+
+.history-card {
+  padding: 18px;
+  border: 1px solid #303C5E;
+  border-radius: 10px;
+  background: #101A30;
+  color: #F5F3FF;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  transition: 0.3s;
+}
+
+.history-card span {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  color: #F5F3FF;
+}
+
+.history-card small {
+  color: #8290AD;
+  opacity: 1;
+}
+
+.history-card:hover,
+.history-card.active {
+  border-color: #8A55F7;
+  background: rgba(138, 85, 247, 0.12);
+  box-shadow: 0 0 12px rgba(138, 85, 247, 0.15);
+}
+
+.history-detail {
+  flex: 1;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #8A55F7;
+  border-radius: 10px;
+  background: #101A30;
+  color: #F5F3FF;
+  overflow-wrap: anywhere;
+}
+
+.history-detail pre {
+  padding: 15px;
+  border-radius: 8px;
+  background: #080F20;
+  border: 1px solid #303C5E;
+  color: #A5B1CC;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+  .history-layout {
+    flex-direction: column;
+  }
+
+  .history-list,
+  .history-detail {
+    width: 100%;
+  }
+
+  .history-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* EDITOR LIGHT MODE */
+
+.code-editor-page.light {
+  background: #F5F3FF;
+  color: #080B18;
+}
+
+.code-editor-page.light .editor-page-header {
+  background: #FFFFFF;
+  border-bottom: 1px solid #D8DDF0;
+}
+
+.code-editor-page.light .editor-page-header h2,
+.code-editor-page.light .editor-container h1,
+.code-editor-page.light .question-box h3,
+.code-editor-page.light .monaco-header h3,
+.code-editor-page.light .output-box h3 {
+  color: #8A55F7;
+}
+
+.code-editor-page.light .question-box,
+.code-editor-page.light .monaco-box,
+.code-editor-page.light .output-box {
+  background: #FFFFFF;
+  border: 1px solid #D8DDF0;
+  color: #080B18;
+}
+
+.code-editor-page.light .question-box textarea,
+.code-editor-page.light .monaco-header select {
+  background: #F5F3FF;
+  color: #080B18;
+  border: 1px solid #D8DDF0;
+}
+
+.code-editor-page.light .question-box textarea::placeholder {
+  color: #64748B;
+}
+
+.code-editor-page.light .output-box pre {
+  color: #334155;
+}
