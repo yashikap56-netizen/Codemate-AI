@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Home from "./pages/Home";
 import Login from "./pages/Login";
-import Signup from "./pages/signup.jsx";
+import Signup from "./pages/Signup.jsx";
 import ChooseWorkspace from "./pages/ChooseWorkspace";
 import Dashboard from "./Dashboard";
 import Editor from "./pages/Editor";
